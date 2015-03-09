@@ -1,6 +1,6 @@
 **Att göra:**
 
-Bestäm allmänt upplägg (views/flöde/funktioner): Flöde med "startsida", sen får man en ny mening för varje man klarar av (Och avancerar en level) och sen kommer man till nån form mål-sida.
+Bestäm allmänt upplägg (views/flöde/funktioner): Flöde med "startsida", sen får man en ny mening för varje man klarar av (och avancerar en level) och sen kommer man till nån form av mål-sida. (DAVID halvfixar)
 
 Drag/Drop i angular? (MAX) 
 
@@ -8,7 +8,7 @@ Fixa så att animationen går åt rätt håll och följer Level. (ROBIN?)
 
 Fixa setCorrect när man får nu mening och komplettera checkMySent.. (DAVID)
 
-Försök få ihop snygg ”startsida” + kanske gubbar + fixad layout? 
+Kanske gubbar + fixad layout? 
 
 Lösa så att man kan lägga till samma ord flera gånger
 
