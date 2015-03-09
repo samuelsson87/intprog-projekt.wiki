@@ -10,6 +10,8 @@ Fixa setCorrect när man väljer mening och komplettera checkMySent..) (DAVID)
 
 Försök få ihop snygg ”startsida” + kanske gubbar + fixad layout?
 
+Styr upp map/scoreboard
+
 Lösa så att man kan lägga till samma ord flera gånger
 
 Snyggare ”alert” när man klarar nåt
