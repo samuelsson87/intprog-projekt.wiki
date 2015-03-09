@@ -1,16 +1,14 @@
 **Att göra:**
 
-Bestäm allmänt upplägg
+Bestäm allmänt upplägg (views/flöde/funktioner)
 
 Drag/Drop i angular? (MAX) 
 
-Flera views på samma sida? (typ meningar + scoreboard)     (SANNA)
+Fixa så att animationen går åt rätt håll och följer Level. (ROBIN?)
 
 Fixa setCorrect när man väljer mening och komplettera checkMySent..) (DAVID)
 
 Försök få ihop snygg ”startsida” + kanske gubbar + fixad layout?
-
-Styr upp map/scoreboard (SANNA)
 
 Lösa så att man kan lägga till samma ord flera gånger
 
