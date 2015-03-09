@@ -4,13 +4,13 @@ Bestäm allmänt upplägg
 
 Drag/Drop i angular? (MAX) 
 
-Flera views på samma sida? (typ meningar + scoreboard)     (DAVID?)
+Flera views på samma sida? (typ meningar + scoreboard)     (SANNA)
 
 Fixa setCorrect när man väljer mening och komplettera checkMySent..) (DAVID)
 
 Försök få ihop snygg ”startsida” + kanske gubbar + fixad layout?
 
-Styr upp map/scoreboard
+Styr upp map/scoreboard (SANNA)
 
 Lösa så att man kan lägga till samma ord flera gånger
 
