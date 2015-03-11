@@ -25,5 +25,7 @@ Randomfunktionen ger ibland error och den ändrar vid varje klick.. (SANNA)
 
 
 Commita inte direkt till master, mergea bara klara branches dit. 
+
 Försök hålla till angular!
+
 Kommentera mera?
