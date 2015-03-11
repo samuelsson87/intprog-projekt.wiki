@@ -1,16 +1,16 @@
 **Att göra:**
 
-Bestäm allmänt upplägg (views/flöde/funktioner): Flöde med "startsida", sen får man en ny mening för varje man klarar av (och avancerar en level) och sen kommer man till nån form av mål-sida. (DAVID halvfixar)
+Bestäm allmänt upplägg (views/flöde/funktioner): Flöde med "startsida", sen får man en ny mening för varje man klarar av (och avancerar en level) och sen kommer man till nån form av mål-sida. (MAX?)
 
-Drag/Drop i angular? (MAX) 
+Drag/Drop i angular (David) 
 
-Fixa så att animationen går åt rätt håll och följer Level. (ROBIN?)
+Fixa progress bar (ROBIN)
 
-Fixa setCorrect när man får nu mening och komplettera checkMySent.. (DAVID)
+Fixa setCorrect när man får ny mening och komplettera checkMySent.. (DAVID)
 
 Kanske gubbar + fixad layout? 
 
-Lösa så att man kan lägga till samma ord flera gånger
+Lösa så att man kan lägga till samma ord flera gånger?
 
 Snyggare ”alert” när man klarar nåt  (SANNA)
 
@@ -25,5 +25,5 @@ Randomfunktionen ger ibland error och den ändrar vid varje klick.. (SANNA)
 
 
 Commita inte direkt till master, mergea bara klara branches dit. 
-
+Försök hålla till angular!
 Kommentera mera?
