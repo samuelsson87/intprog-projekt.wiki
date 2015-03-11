@@ -1,6 +1,6 @@
 **Att göra:**
 
-Bestäm allmänt upplägg (views/flöde/funktioner): Flöde med "startsida", sen får man en ny mening för varje man klarar av (och avancerar en level) och sen kommer man till nån form av mål-sida. (MAX?)
+Bestäm allmänt upplägg (views/flöde/funktioner): Flöde med "startsida", sen får man en ny mening för varje man klarar av (och avancerar en level) och sen kommer man till nån form av mål-sida? (MAX?)
 
 Drag/Drop i angular (David) 
 
@@ -14,11 +14,9 @@ Lösa så att man kan lägga till samma ord flera gånger?
 
 Snyggare ”alert” när man klarar nåt  (SANNA)
 
-Styra upp enhetliga knappar
+Styra upp enhetliga knappar (Halvfixat?)
 
-Fixa så att level/score uppdateras vid rätt på mening (ENKEL UPPGIFT)
-
-Randomfunktionen ger ibland error och den ändrar vid varje klick.. (SANNA)
+Fixa så att level/score uppdateras vid rätt på mening (fixat?)
 
 
 **Övrigt:**
