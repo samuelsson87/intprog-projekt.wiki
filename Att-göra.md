@@ -18,6 +18,8 @@ Styra upp enhetliga knappar (Halvfixat?) (SANNA)
 
 Fixa så att level/score uppdateras vid rätt på mening (fixat?)(MAX?)
 
+När allt funkar: Fler levels
+
 
 **Övrigt:**
 
