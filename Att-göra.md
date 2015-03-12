@@ -2,21 +2,13 @@
 
 Bestäm allmänt upplägg (views/flöde/funktioner): Flöde med "startsida", sen får man en ny mening för varje man klarar av (och avancerar en level) och sen kommer man till nån form av mål-sida? (MAX)
 
-Drag/Drop i angular (David) 
+Rättning av Drag/Drop-orden i angular (David + Hjälp?) 
 
 Fixa progress bar (ROBIN)
 
-Fixa setCorrect när man får ny mening och komplettera checkMySent.. (DAVID)
+Fixa setCorrect när man får ny mening och komplettera checkMySent.. (DAVID/MAX?)
 
 Kanske gubbar + fixad layout? (SANNA)
-
-Lösa så att man kan lägga till samma ord flera gånger? 
-
-Snyggare ”alert” när man klarar nåt  (SANNA)
-
-Styra upp enhetliga knappar (Halvfixat?) (SANNA)
-
-Fixa så att level/score uppdateras vid rätt på mening (fixat?)(MAX?)
 
 När allt funkar: Fler levels
 
