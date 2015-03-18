@@ -2,7 +2,7 @@
 
 Allmänt upplägg (views/flöde/funktioner): Flöde med "startsida", sen får man en ny mening för varje man klarar av (och avancerar en level) och sen kommer man till nån form av mål-sida? (MAX)
 
-Fixa progress bar (Bör finnas i alla/flera views enligt Filip?) (ROBIN)
+Fixa progress bar + typ scoreboard (typ scoreboard bör finnas i alla/flera views enligt Filip?) (ROBIN)
 
 Kanske gubbar + fixad layout? (SANNA)
 
