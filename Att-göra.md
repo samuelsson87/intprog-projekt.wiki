@@ -8,6 +8,8 @@ Kanske gubbar + fixad layout? (SANNA)
 
 Fixa stylingen på D&D (En del av "bakgrundsfärgen" ) (SANNA FIXAD) 
 
+DnD i safari/firefox buggar så att man markerar delar av sidan?
+
 Fixa så det funkar att lägga till nytt första ord?
 
 Fixa så att man kan ta bort enstaka ord?
