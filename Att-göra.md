@@ -1,4 +1,5 @@
 **Att göra:**
+
 DnD i safari/firefox buggar så att man markerar delar av sidan
 
 Fixa så det funkar att lägga till nytt första ord?
